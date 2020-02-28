@@ -32,6 +32,7 @@ U, V = gnmf.factorize()
 - `X`: an instance of `numpy` array or matrix - the original matrix with dimension (n, m)
 - `rank` (int): the matrix factorization rank, by default = 10
 - `p` (int): the number of nearest neighbors when generating the weight matrix, by default = 3
+- `lmbda` (float): the regularizer parameter, by default = 0.5
 - `W`: the *symmetric* weight matrix, an instance of `numpy` array or matrix; `p` will be ignored if `W` is provided, by default = None
 - `method` (str): the update method, by default = "euclidean"
 - `knn_index_type`: an instance of faiss index for computing p-nearest neighbors in matrix generation if `W` is not provided, by default = IndexFlatL2
