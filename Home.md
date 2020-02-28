@@ -35,7 +35,7 @@ U, V = gnmf.factorize()
 - `p` (int): the number of nearest neighbors when generating the weight matrix, by default = 3
 - `lmbda` (float): the regularizer parameter, by default = 0.5
 - `W`: the *symmetric* weight matrix, an instance of `numpy` array or matrix; `p` will be ignored if `W` is provided, by default = None
-- `method` (str): the update method "euclidean" or "divergence", by default = "euclidean"; check the Note above
+- `method` (str): the update method "euclidean" or "divergence", by default = "euclidean"; check the [Note](#user-content-note) above
 - `knn_index_type`: an instance of faiss index for computing p-nearest neighbors in matrix generation if `W` is not provided, by default = IndexFlatL2
 - `knn_index_args`: the arguments when creating an instance of faiss index, by default = None
 
