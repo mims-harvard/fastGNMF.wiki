@@ -1,5 +1,6 @@
 fastGNMF is a python module for graph-regularized non-negative matrix factorization (Cai, 2011). It uses [faiss](https://github.com/facebookresearch/faiss) library to speed up the similarity search (i.e., p-nearest neighbor) when generating the weight matrix.
 
+### Note
 Currently, while the Euclidean update approach works fine, the divergence update approach still needs more improvements and testing.
 
 ## Naming Convention
@@ -34,7 +35,7 @@ U, V = gnmf.factorize()
 - `p` (int): the number of nearest neighbors when generating the weight matrix, by default = 3
 - `lmbda` (float): the regularizer parameter, by default = 0.5
 - `W`: the *symmetric* weight matrix, an instance of `numpy` array or matrix; `p` will be ignored if `W` is provided, by default = None
-- `method` (str): the update method, by default = "euclidean"
+- `method` (str): the update method "euclidean" or "divergence", by default = "euclidean"; check the Note above
 - `knn_index_type`: an instance of faiss index for computing p-nearest neighbors in matrix generation if `W` is not provided, by default = IndexFlatL2
 - `knn_index_args`: the arguments when creating an instance of faiss index, by default = None
 
